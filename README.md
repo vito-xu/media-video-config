@@ -6,6 +6,7 @@ TVBox / FongMi 配置发布仓库。只存放运行期需要的文件。
 
 - `config.json` — 站点与直播入口配置
 - `js/` — type:3 QuickJS 爬虫
+- `py/` — type:3 Python 爬虫（账号中心）
 - `live/` — 内置直播源
 
 ## 设备配置地址（统一使用这个）
@@ -25,6 +26,14 @@ https://cdn.jsdelivr.net/gh/vito-xu/media-video-config@main/config.json
 
 > jsDelivr 的 `@main` 是分支缓存，长达 12 小时且全球节点不一致，
 > 曾出现同一地址不同设备拿到不同版本的问题，因此不再作为主地址。
+
+## 账号中心（B 站扫码登录）
+
+`account` 是 `type: 3` 的 py 源，依赖 APK 内置 Python 运行时：
+python flavor 或官方 2.7.2 可用；自编译的 java flavor 没有 `libpython3.8.so`，
+进入该站点会是空白页。
+
+凭证只写设备本地 `Path.py()/account/bili.json`，不写配置、不进备份。
 
 ## 更新
 
